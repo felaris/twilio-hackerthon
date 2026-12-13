@@ -1,0 +1,17 @@
+{
+  "name": "scam-drill",
+  "version": "1.0.0",
+  "description": "A voice-first NPC on a Twilio phone number: a fictional mobile-money scammer calls you, you practise saying no, and an SMS debrief shows the red flags you missed.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
